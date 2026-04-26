@@ -1,0 +1,48 @@
+{
+    "titolo": "Tra pagine e piazza, sul sentiero di Henry James",
+    "descrizione_progetto": "La passeggiata pensata per far rivivere a Henry James i migliori momenti e ricordi avuti nella capitale italiana.",
+    "autore": "Baiocchi Sara",
+    "soggetto": {
+        "nome": "Henry James",
+        "dati_biografici": {
+            "nascita": "New York, 1843",
+            "morte": "Londra, 28 Febbraio 1916",
+            "eta_decesso": 72
+        },
+        "caratteristiche": [
+            "Maestro del realismo psicologico",
+            "Capace di trasformare l'azione narrativa in movimenti impercettibili della coscienza",
+            "Sensibilità per le sfumature del comportamento sociale e morale"
+        ]
+    },
+    "itinerario_a_piedi": {
+        "filosofia": "Percorso pensato per ammirare i vicoli meno frequentati e i dettagli non visibili con i mezzi di trasporto",
+        "tappe": [
+            {
+                "nome": "Villa Borghese",
+                "descrizione": "Cuore verde di Roma, fonde natura, arte e svago. Ospita la Galleria Borghese.",
+                "distanza_prossima_tappa": "14 min a piedi"
+            },
+            {
+                "nome": "Piazza di Spagna e Scalinata Trinità dei Monti",
+                "descrizione": "Immagine celebre di Roma, connubio di urbanistica scenografica e grazia architettonica.",
+                "distanza_prossima_tappa": "600m"
+            },
+            {
+                "nome": "Fontana di Trevi",
+                "descrizione": "Trionfo di scultura e architettura barocca dominata dalla figura di Oceano.",
+                "distanza_prossima_tappa": "600m"
+            },
+            {
+                "nome": "Pantheon",
+                "descrizione": "Monumento meglio conservato dell'antica Roma con cupola e oculo aperto.",
+                "distanza_prossima_tappa": "400m"
+            },
+            {
+                "nome": "Piazza Navona",
+                "descrizione": "Esempio di continuità storica urbana che ricalca il perimetro dell'antico Stadio di Domiziano.",
+                "distanza_prossima_tappa": null
+            }
+        ]
+    }
+}
